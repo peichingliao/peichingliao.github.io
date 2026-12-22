@@ -182,7 +182,13 @@ App 內的資料（最愛座標、路徑、設定、配對檔）**不會遺失**
 LocalDevVPN 要重新 Connect，開發者映像會自動重新掛載。
 
 **Q：換手機、重設、或系統更新之後？**
-配對檔會失效，重跑步驟 2、6、8（信任電腦 → 重新匯出配對檔 → 在 App 裡匯入）即可。
+配對檔會失效，重跑步驟 2、6、8（信任電腦 → 重新匯出配對檔 → 在 App 裡匯入）即可。第 6 步匯出前
+先在 iLoader 按紅色的 **Delete Stored Pairing**，再重新選你的裝置，不然它可能匯出舊的配對。
+
+**Q：通道連不上，訊息寫「這台裝置不認得目前的配對檔」或 `code: 54`／`Connection reset by peer`？**
+LocalDevVPN 是通的，是手機不認得配對檔裡的身分。iLoader 會記住之前的配對，手機那邊的配對失效後
+（例如系統更新），它照樣匯出舊的那份。在 iLoader 按紅色的 **Delete Stored Pairing** → 重新選你的
+裝置 → **Export Pairing File** → 在 FlySP 匯入新檔案即可。
 
 **Q：可以不要每 7 天弄一次嗎？**
 可以，但要開發者付費：Apple Developer Program（US$99/年）的 ad-hoc 簽章有效期一年。代價是
